@@ -13,7 +13,8 @@ tools. Use only the ones it lists:
 - `recent_conversations`: list their most recently updated conversations, with
   an optional `limit` from 1 to 50 (10 if you leave it out). Use it for "what
   have I been working on" when there is no search term.
-- `remember_conversation`: save this conversation to their Seal.
+- `save_note`: save a short note of what the person asked you to keep, with a
+  `title` and the `note`.
 
 ## When to use it
 
@@ -70,21 +71,21 @@ minute.
 
 ## Saving
 
-Call `remember_conversation` when the person asks you to save, remember, note
-or keep something. Do not save a conversation they have not asked you to save.
+Call `save_note` when the person asks you to save, remember, note or keep
+something. Do not save anything they have not asked you to keep.
 
-- Pass the same `conversation_id` every time for one chat, the host's own id
-  for this conversation if you have one. Sending again updates the saved copy
-  instead of storing a second one.
-- Send the turns as they were written, oldest first, each with `role` set to
-  "user" or "assistant". Do not paraphrase or summarize, and do not add turns
-  nobody said. Include `at` (Unix seconds) only when you know when a turn was
-  taken.
-- Seal stores the save as your account of the conversation, marked as an
-  assistant's save rather than the person's own words.
+- Give it a short `title`, a few words, at most 120 characters.
+- Write the `note` yourself, in a few sentences, with only what they asked to
+  keep: the decision, the preference, the fact, or the points you worked out
+  together. At most 2000 characters. Never send the whole conversation, its
+  turns or a transcript.
+- Each call saves one new note and changes none already saved, so save each
+  thing once.
+- Seal stores the note as your account, marked as an assistant's save rather
+  than the person's own words.
 - If Seal answers that it saved nothing, tell the person and pass on what the
   answer says to do. Usually that is opening https://app.myseal.ai once on a
-  device; then send it again.
+  device, or making the note shorter; then send it again.
 - A search or a read never saves anything.
 
 ## Questions about privacy
