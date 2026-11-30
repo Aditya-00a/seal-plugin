@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seal": {
+      "type": "http",
+      "url": "https://mcp.myseal.ai/mcp"
+    }
+  }
+}
