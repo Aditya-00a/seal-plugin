@@ -23,8 +23,8 @@ tools. Use only the ones it lists:
   we made"). Check Seal before asking them to repeat themselves.
 - They ask you to save, remember, note or keep something.
 
-Do not use Seal for general knowledge, or to look up anyone but the person you
-are talking to.
+Do not use Seal for general knowledge that has nothing to do with the person's
+own past.
 
 ## How a read works
 
@@ -38,10 +38,12 @@ minute.
 - Make one read at a time, never several at once. Each read is a card the
   person has to approve, so write one good query rather than many small ones.
 - If the tool answers that Seal did not answer the read, do not guess why.
-  Seal gives the same answer whether they pressed Don't send or no Seal page
-  was open and on screen. Tell them to open https://app.myseal.ai, unlock it,
-  keep it on screen and press Send when the card appears, and try again once
-  they say they are ready. Do not retry on your own in a loop.
+  Seal gives the same answer whether they pressed Don't send, did not choose in
+  time, or their Seal page was hidden, locked or closed before it took the
+  read. Tell them that if they want it answered, they should open
+  https://app.myseal.ai, unlock it, keep it on screen and press Send when the
+  card appears, and try again only once they say they are ready. If they chose
+  Don't send, leave it. Do not retry on your own in a loop.
 - If it answers that Seal is already waiting on them for other reads, wait and
   ask again in a minute.
 - If it answers that their memory is not reachable, tell them reading is not
@@ -78,11 +80,11 @@ or keep something. Do not save a conversation they have not asked you to save.
   "user" or "assistant". Do not paraphrase or summarize, and do not add turns
   nobody said. Include `at` (Unix seconds) only when you know when a turn was
   taken.
-- Seal stores the save as your account of the conversation, marked as coming
-  from you.
-- If Seal answers that it cannot save yet because the person has not opened
-  Seal on a device since connecting, ask them to open https://app.myseal.ai
-  once, then send it again.
+- Seal stores the save as your account of the conversation, marked as an
+  assistant's save rather than the person's own words.
+- If Seal answers that it saved nothing, tell the person and pass on what the
+  answer says to do. Usually that is opening https://app.myseal.ai once on a
+  device; then send it again.
 - A search or a read never saves anything.
 
 ## Questions about privacy

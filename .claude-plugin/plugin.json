@@ -2,7 +2,7 @@
   "name": "seal",
   "displayName": "Seal",
   "version": "0.1.0",
-  "description": "Look things up in your own Seal memory and save conversations to it. Claude gets an answer only after you press Send on your open Seal page.",
+  "description": "Look things up in your own Seal memory and save conversations to it. Claude reads nothing from it until you approve each read on your open Seal page.",
   "author": {
     "name": "Asion",
     "url": "https://myseal.ai"
