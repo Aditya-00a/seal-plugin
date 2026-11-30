@@ -10,6 +10,6 @@
   "homepage": "https://myseal.ai",
   "repository": "https://github.com/Aditya-00a/seal-plugin",
   "keywords": ["memory", "personal-memory", "notes", "privacy"],
-  "icon": "./assets/seal-app-icon-512.png",
+  "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://myseal.ai/privacy"
 }
