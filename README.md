@@ -6,7 +6,7 @@ Seal is a private memory for your own conversations, chats, notes and mail.
 Your vault is encrypted on your device before it is stored, and Seal's servers
 store it only as encrypted copies that they cannot open. This plugin connects
 Claude to your Seal, so Claude can look things up in it and save a
-conversation to it when you ask.
+short note to it when you ask.
 
 Seal is made by Asion LLC.
 
@@ -48,11 +48,11 @@ again.
 
 ## Saving to Seal
 
-When you ask Claude to save or remember something, Claude sends the
-conversation to Seal's gateway, which seals it to your vault's inbox key when
-it arrives. Seal files it the next time you open Seal on a device, and keeps it
-as Claude's account of the conversation, marked as an assistant's save rather
-than your own words. Saving works while Seal is closed. If Claude says Seal
+When you ask Claude to save or remember something, Claude writes a short note
+of what you asked it to keep, never the whole conversation, and sends it to
+Seal's gateway, which seals it to your vault's inbox key when it arrives. Seal
+files it the next time you open Seal on a device, and keeps it as Claude's
+note, marked as an assistant's save rather than your own words. Saving works while Seal is closed. If Claude says Seal
 cannot save yet, open Seal once on a device and ask again.
 
 ## Try it
@@ -61,7 +61,7 @@ cannot save yet, open Seal once on a device and ask again.
 - "Search Seal for what I wrote about switching to a standing desk."
 - "What have I been working on lately? Look at my recent conversations in
   Seal."
-- "Save this conversation to Seal."
+- "Save a note to Seal of what we just decided."
 
 ## What this plugin contains and sends
 
@@ -74,14 +74,14 @@ Asion runs on Amazon Web Services. What passes through it:
   account. You type your password on Seal's sign-in page, not in Claude.
 - When Claude reads: the question Claude asks, and then the text you approved,
   on its way to Claude.
-- When Claude saves: the conversation Claude sends.
+- When Claude saves: the short note Claude writes.
 
 Seal's gateway sees what Claude asks and what you approve in the clear while it
 passes them on, and logs neither. While a read waits, it keeps the question
 sealed to your vault and your answer encrypted under a key sealed inside that
 question, and deletes both when the read ends. A read that ends badly can leave
 them for up to an hour, and the gateway's backups keep that ciphertext for up
-to seven days. A conversation Claude saves is in the clear only while the
+to seven days. A note Claude saves is in the clear only while the
 gateway seals it on arrival, and then waits sealed, for up to ninety days,
 until a device of yours files it.
 
