@@ -20,15 +20,31 @@ Seal is made by Asion LLC.
 
 ## Connect Seal in Claude
 
-1. Add the Seal plugin to Claude from the plugin directory.
-2. Open the plugin's Connectors tab and connect Seal. A Seal page opens that
-   names Claude and what it asks to do. Continue, then sign in with your Seal
-   account on Seal's sign-in page, which Amazon Cognito runs, with a code from
-   your authenticator app if you use two-step sign-in.
+On claude.ai or in the Claude app:
+
+1. Open
+   [Add Seal to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Seal&connectorUrl=https%3A%2F%2Fmcp.myseal.ai%2Fmcp).
+   Claude's Add custom connector box opens with Seal's name and address
+   filled in. Press Add. On a Team or Enterprise plan, an owner adds it in
+   the organization's settings first.
+2. Connect Seal. A Seal page opens that names Claude and what it asks to do.
+   Continue, then sign in with your Seal account on Seal's sign-in page, which
+   Amazon Cognito runs, with a code from your authenticator app if you use
+   two-step sign-in.
 3. Open [app.myseal.ai](https://app.myseal.ai) and unlock your vault.
 
-In Claude Code the Seal connector loads with the plugin. Run /mcp there to sign
-in.
+This adds Seal's connector. The plugin's skill, which tells Claude when to use
+Seal, comes with the plugin in Claude Code.
+
+In Claude Code, add this repository as a plugin marketplace and install the
+plugin:
+
+```
+/plugin marketplace add Aditya-00a/seal-plugin
+/plugin install seal@seal
+```
+
+The Seal connector loads with the plugin. Run /mcp there to sign in.
 
 ## What happens on each read
 

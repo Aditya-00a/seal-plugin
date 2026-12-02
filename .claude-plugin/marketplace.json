@@ -1,0 +1,24 @@
+{
+  "name": "seal",
+  "owner": {
+    "name": "Asion LLC"
+  },
+  "metadata": {
+    "description": "Seal for Claude: your own private memory, read only with your approval. Made by Asion LLC."
+  },
+  "plugins": [
+    {
+      "name": "seal",
+      "source": "./",
+      "description": "Look things up in your own Seal memory and save short notes to it. Claude reads nothing from it until you approve each read on your open Seal page.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Asion LLC",
+        "url": "https://myseal.ai"
+      },
+      "homepage": "https://myseal.ai",
+      "repository": "https://github.com/Aditya-00a/seal-plugin",
+      "keywords": ["memory", "personal-memory", "notes", "privacy"]
+    }
+  ]
+}
