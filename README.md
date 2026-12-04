@@ -1,6 +1,6 @@
 # Seal
 
-![The Seal logo](assets/seal-app-icon-128.png)
+![The Seal logo](.claude-plugin/icon.png)
 
 Seal is a private memory for your own conversations, chats, notes and mail.
 Your vault is encrypted on your device before it is stored, and Seal's servers

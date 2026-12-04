@@ -1,7 +1,7 @@
 {
   "name": "seal",
   "displayName": "Seal",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Look things up in your own Seal memory and save short notes to it. Claude reads nothing from it until you approve each read on your open Seal page.",
   "author": {
     "name": "Asion LLC",
